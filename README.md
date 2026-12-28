@@ -5,6 +5,9 @@ Oefen met indicatieve testen op lichaamsvloeistoffen: lees de uitslag, bedenk we
 *English: practise reading presumptive tests for blood, semen, saliva and urine, and spotting false positives. Use the English button at the top right.*
 
 <!-- screenshots:start -->
+<img src="docs/screenshots/case.png" alt="Een zaak met drie uitslagen op de werktafel en de uitleg per kandidaat" width="1200">
+
+<img src="docs/screenshots/table.png" alt="De tabel met kruisreacties, met zure fosfatase bij thee gekozen" width="1200">
 <!-- screenshots:end -->
 
 **De vlekken en zaken zijn verzonnen. De uitslagen per materiaal komen uit gepubliceerde bronnen, of staan aangegeven als redenering.**
