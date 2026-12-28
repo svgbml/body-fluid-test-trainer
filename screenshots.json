@@ -1,0 +1,9 @@
+{
+  "build": "node build.js",
+  "page": "dist/Body-Fluid-Test-Trainer.html",
+  "height": 900,
+  "shots": [
+    { "name": "case", "alt": "Een zaak met drie uitslagen op de werktafel en de uitleg per kandidaat", "steps": [{ "run": "openCase('R-4821'); for (const id of ['gpa', 'tmb', 'luminol']) { doTest(id); answerTest(current.left.filter((s) => Game.possible(id, s, current.results[id]))); } document.activeElement.blur(); window.scrollTo(0, 0)" }, { "wait": 900 }] },
+    { "name": "table", "alt": "De tabel met kruisreacties, met zure fosfatase bij thee gekozen", "steps": [{ "click": "[data-mode=table]" }, { "run": "choose('ap', 'tea'); document.activeElement.blur(); window.scrollTo(0, 0)" }, { "wait": 200 }] }
+  ]
+}
