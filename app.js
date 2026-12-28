@@ -217,6 +217,7 @@ function renderResults() {
   const tried = PARTS.filter((p) => results[p]);
   $('results').replaceChildren(...(tried.length ? tried.map((p) => el('tr', {}, el('th', { scope: 'row' }, t('res_' + p)), el('td', {}, t('resultsRow', { n: results[p].right, all: results[p].all })))) : [el('tr', {}, el('td', {}, t('resultsNone')))]));
   $('clear').disabled = !tried.length;
+  showProgress($('results'), tried.map((p) => [...bothNames('res_' + p), results[p].right, results[p].all]));
 }
 function render() { // at the start, after an answer and after a change of language
   for (const b of $('modes').children) b.ariaCurrent = b.dataset.mode === mode ? 'true' : null;
